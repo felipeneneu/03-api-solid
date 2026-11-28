@@ -1,5 +1,7 @@
 import { randomUUID } from 'node:crypto'
-import { sqliteTable, text } from 'drizzle-orm/sqlite-core'
+import { relations } from 'drizzle-orm'
+import { int, sqliteTable, text } from 'drizzle-orm/sqlite-core'
+import { checkInTable } from './check-in'
 
 export const userTable = sqliteTable('users', {
   id: text()
@@ -7,5 +9,14 @@ export const userTable = sqliteTable('users', {
     .$defaultFn(() => randomUUID()),
   name: text().notNull(),
   email: text().notNull().unique(),
+  password_hash: text().notNull(),
+  created_at: int({
+    mode: 'timestamp',
+  })
+    .$defaultFn(() => new Date())
+    .notNull(),
 })
 
+export const userRelations = relations(userTable, ({ many }) => ({
+  checkIns: many(checkInTable),
+}))

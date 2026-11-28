@@ -4,7 +4,7 @@
 **Mentor:** Silvers Rayleigh  
 **Mar Atual:** Grand Line — Em **Water 7** (Estaleiro da Galley-La)  
 **Navio Atual:** Going Merry com Casco Reforçado, Canhões E2E e Cozinha do Baratie  
-**Recompensa Atual (Bounty):** ฿ 160.000.000 Berries _(O Libertador de Alabasta)_
+**Recompensa Atual (Bounty):** ฿ 175.000.000 Berries _(O Libertador de Alabasta)_
 
 ---
 
@@ -54,6 +54,8 @@
 
 - [x] **A Fundação do Estaleiro:** Setup Fastify, versões exatas no NPM (`.npmrc`), Zod Env, Biome (`2.6.9`) com estilo Rocketseat e Path Aliases (`@/*`) no `tsconfig.json`.
 - [x] **Ferramentaria Moderna & UUID:** Migração de ESLint/Prisma RC para Biome + Drizzle (`@libsql/client`) com schemas modulares e geração de UUID na aplicação.
+- [x] **Modelagem Relacional (Drizzle):** Schemas `users`, `gyms` e `check_ins` com Foreign Keys (`.references`) e `relations()` tipadas.
+- [x] **Caso de Uso & SOLID (DIP):** Separação `register-controller.ts` vs `RegisterService`, contrato puro `UsersRepository`, `DrizzleUsersRepository` e erro de domínio `UserAlreadyExistisError`.
 
 ---
 
@@ -74,3 +76,5 @@
 | **2026-11-26** | **Vitória na Boss Fight 02: O Golpe de Estado do Crocodile (Alabasta)**  | **+ ฿ 40.000.000 Berries**| **Alabasta** |
 | **2026-11-27** | **Desembarque em Water 7: Fundação do Estaleiro (`03-api-solid`)**       | **+ ฿ 5.000.000 Berries** | **Water 7**  |
 | **2026-11-27** | **Modernização do Estaleiro: Biome no TS 7, Drizzle + SQLite & UUIDs**   | **+ ฿ 5.000.000 Berries** | **Water 7**  |
+| **2026-11-27** | **Modelagem de Water 7: Schemas Modulares, FKs e `relations()`**         | **+ ฿ 5.000.000 Berries** | **Water 7**  |
+| **2026-11-28** | **Implementando SOLID: Caso de Uso, Repository Pattern e DIP**           | **+ ฿ 10.000.000 Berries**| **Water 7**  |
