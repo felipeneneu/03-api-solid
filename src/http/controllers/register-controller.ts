@@ -31,7 +31,7 @@ export async function registerController(
         message: err.message,
       })
     }
-    return reply.status(500).send() // TODO fix error
+    throw err
   }
 
   return reply.status(201).send()
