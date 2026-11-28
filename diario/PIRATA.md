@@ -1,0 +1,76 @@
+# 🏴‍☠️ Ficha do Pirata: O Capitão da Grand Line
+
+**Capitão / Aprendiz:** Felipe Neneu  
+**Mentor:** Silvers Rayleigh  
+**Mar Atual:** Grand Line — Em **Water 7** (Estaleiro da Galley-La)  
+**Navio Atual:** Going Merry com Casco Reforçado, Canhões E2E e Cozinha do Baratie  
+**Recompensa Atual (Bounty):** ฿ 160.000.000 Berries _(O Libertador de Alabasta)_
+
+---
+
+## 📊 Atributos de Haki (Status de Engenharia)
+
+```
+[▓▓▓▓▓▓▓░░░] Haki da Observação (Kenbunshoku) - Nv. 7 [LEVEL UP!]
+  ↳ Domínio pleno de testes automatizados E2E, Vitest, Supertest, simulação de requisições e antecipação de bugs.
+
+[▓▓▓▓▓▓▓▓░░] Haki do Armamento (Busoshoku) - Nv. 8 [LEVEL UP!]
+  ↳ Desacoplamento arquitetural (app vs server), isolamento de ambientes com .env.test e automação de migrations com rollback/latest.
+
+[▓▓▓░░░░░░░] Haki do Conquistador (Haoshoku) - Nv. 3 [LEVEL UP!]
+  ↳ Capacidade de diagnosticar bugs sutis de auto-import, sobrecarga de tipos e condução de suítes de testes autônomas.
+```
+
+---
+
+## 🏆 Árvore de Habilidades
+
+### ⚓ Arco 1: East Blue (Fundamentos Nativos) — 100% CONCLUÍDO!
+
+- [x] **Comunicação por Pombos-Correio (HTTP Nativo):** Servidor puro com `node:http`.
+- [x] **Sinais Semânticos (Status Codes):** Diferenciação de `200`, `201`, `204`, `400` e `404`.
+- [x] **Cargas na Memória:** Ciclo de vida da memória RAM vs Disco.
+- [x] **O Rio de Dados (Streams & Chunks):** Readable, Writable e Transform streams com `.pipe()`.
+- [x] **Alocação de Baixo Nível (Buffers):** Criação e conversão binária (`Buffer`).
+- [x] **O Baú Físico (Persistência com `node:fs`):** Banco de dados baseado em arquivo.
+- [x] **A Bússola das Rotas (Regex Routing):** Extração dinâmica de parâmetros na URL.
+- [x] **Boss Fight do East Blue (O Baratie):** ⚔️ **DERROTADO COM SUCESSO!**
+
+---
+
+### 🧭 Arco 2: Alabasta (Fastify, TypeScript, REST & Cookies) — 100% CONCLUÍDO!
+
+- [x] **A Chegada a Nanohana:** Setup de Fastify com TypeScript, TSX & ESLint.
+- [x] **As Catacumbas Reais (Knex, SQLite & Migrations):** Banco de dados relacional e controle de versão de banco.
+- [x] **O Log Pose do Esquema:** Validação estrita de contratos e schemas de ambiente com Zod.
+- [x] **A Água no Deserto (Cookies & Contexto):** Identificação de usuários sem login via Cookies e `preHandler`.
+- [x] **O Teste dos Guerreiros (Testes Automatizados):** Testes e2e com Vitest e Supertest contra a Baroque Works.
+- [x] **A Conquista dos Céus (Preparação para Deploy):** Build de produção ESM com `tsup` (`--format esm`), isolamento da pasta `dist/` e execução nativa em Node.js (deploy remoto no Render dispensado pelo Capitão).
+- [x] **Boss Fight de Alabasta (O Golpe de Estado do Crocodile):** ⚔️ **DERROTADO COM SUCESSO!**
+
+---
+
+### 🚢 Arco 3: Water 7 (SOLID, Arquitetura em Camadas & Desacoplamento) — EM ANDAMENTO
+
+- [x] **A Fundação do Estaleiro:** Setup Fastify, versões exatas no NPM (`.npmrc`), Zod Env, Biome (`2.6.9`) com estilo Rocketseat e Path Aliases (`@/*`) no `tsconfig.json`.
+- [x] **Ferramentaria Moderna & UUID:** Migração de ESLint/Prisma RC para Biome + Drizzle (`@libsql/client`) com schemas modulares e geração de UUID na aplicação.
+
+---
+
+## 📜 Histórico de Conquistas e Batalhas
+
+| Data           | Batalha / Conquista                                                      | Recompensa Ganha          | Registro     |
+| :------------- | :----------------------------------------------------------------------- | :------------------------ | :----------- |
+| **2026-11-21** | Vitória sobre Streams, Buffers e o erro `duplex: 'half'` no Node 24      | + ฿ 5.000.000 Berries     | East Blue    |
+| **2026-11-22** | O Cofre do Navio: Persistência em disco (`node:fs`) e UUIDs nativos      | + ฿ 3.500.000 Berries     | East Blue    |
+| **2026-11-22** | A Bússola das Rotas: Roteador Nativo com Regex e Query Params            | + ฿ 5.000.000 Berries     | East Blue    |
+| **2026-11-22** | Vitória na Boss Fight 01: O Restaurante Baratie                          | + ฿ 30.000.000 Berries    | East Blue    |
+| **2026-11-22** | A Fundação de Alabasta: Fastify, TypeScript, TSX & Domínio do ESLint     | + ฿ 5.000.000 Berries     | Alabasta     |
+| **2026-11-22** | As Catacumbas Reais: Knex, SQLite, Migrations & Blindagem Zod            | + ฿ 10.000.000 Berries    | Alabasta     |
+| **2026-11-23** | O Livro-Razão de Alabasta: Rotas REST, Zod Params & Tipagem Knex         | + ฿ 10.000.000 Berries    | Alabasta     |
+| **2026-11-23** | A Marca no Braço: Cookies de Sessão, Hooks preHandler & Isolamento       | + ฿ 15.000.000 Berries    | Alabasta     |
+| **2026-11-24** | **O Teste dos Guerreiros: 4/4 Testes E2E com Vitest, Supertest & Knex**  | **+ ฿ 15.000.000 Berries**| **Alabasta** |
+| **2026-11-24** | **Preparação para Deploy: Build ESM com `tsup` & Diagnóstico CJS vs ESM** | **+ ฿ 10.000.000 Berries**| **Alabasta** |
+| **2026-11-26** | **Vitória na Boss Fight 02: O Golpe de Estado do Crocodile (Alabasta)**  | **+ ฿ 40.000.000 Berries**| **Alabasta** |
+| **2026-11-27** | **Desembarque em Water 7: Fundação do Estaleiro (`03-api-solid`)**       | **+ ฿ 5.000.000 Berries** | **Water 7**  |
+| **2026-11-27** | **Modernização do Estaleiro: Biome no TS 7, Drizzle + SQLite & UUIDs**   | **+ ฿ 5.000.000 Berries** | **Water 7**  |
