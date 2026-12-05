@@ -1,5 +1,5 @@
 import { hash } from 'bcryptjs'
-import type { UsersRepository } from '@/repositories/users-repository'
+import type { User, UsersRepository } from '@/repositories/users-repository'
 import { UserAlreadyExistisError } from './errors/user-already-existis-error'
 
 interface RegisterServiceRequest {
@@ -8,10 +8,18 @@ interface RegisterServiceRequest {
   password: string
 }
 
+interface RegisterServiceResponse {
+  user: User
+}
+
 export class RegisterService {
   constructor(private usersRepository: UsersRepository) {}
 
-  async execute({ name, email, password }: RegisterServiceRequest) {
+  async execute({
+    name,
+    email,
+    password,
+  }: RegisterServiceRequest): Promise<RegisterServiceResponse> {
     const password_hash = await hash(password, 6)
 
     const userWithSameEmail = await this.usersRepository.findByEmail(email)
@@ -19,10 +27,12 @@ export class RegisterService {
       throw new UserAlreadyExistisError()
     }
 
-    await this.usersRepository.create({
+    const user = await this.usersRepository.create({
       name,
       email,
       password_hash,
     })
+
+    return { user }
   }
 }

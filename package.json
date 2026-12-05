@@ -1,12 +1,16 @@
 {
   "name": "03-api-solid",
   "version": "1.0.0",
-  "description": "",
+  "description": "GymPass-style check-in REST API built with Fastify, Drizzle ORM, TypeScript, Zod, and SOLID principles.",
   "main": "index.js",
   "scripts": {
     "dev": "tsx watch src/server.ts",
     "start": "node dist/server.js",
-    "build": "tsup src --format esm"
+    "build": "tsup src --format esm",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:ui": "vitest --ui",
+    "test:coverage": "vitest run --coverage"
   },
   "keywords": [],
   "author": "",
@@ -15,10 +19,14 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
     "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vitest/ui": "5.1.2",
     "drizzle-kit": "0.31.11",
     "tsup": "9.0.0",
     "tsx": "4.23.15",
-    "typescript": "7.0.2"
+    "typescript": "7.0.2",
+    "vite-tsconfig-paths": "6.1.1",
+    "vitest": "5.1.2"
   },
   "dependencies": {
     "@libsql/client": "0.18.0",

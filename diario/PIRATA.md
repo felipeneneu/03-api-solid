@@ -4,7 +4,7 @@
 **Mentor:** Silvers Rayleigh  
 **Mar Atual:** Grand Line — Em **Water 7** (Estaleiro da Galley-La)  
 **Navio Atual:** Going Merry com Casco Reforçado, Canhões E2E e Cozinha do Baratie  
-**Recompensa Atual (Bounty):** ฿ 180.000.000 Berries _(O Libertador de Alabasta)_
+**Recompensa Atual (Bounty):** ฿ 185.000.000 Berries _(O Libertador de Alabasta)_
 
 ---
 
@@ -57,6 +57,7 @@
 - [x] **Modelagem Relacional (Drizzle):** Schemas `users`, `gyms` e `check_ins` com Foreign Keys (`.references`) e `relations()` tipadas.
 - [x] **Caso de Uso & SOLID (DIP):** Separação `register-controller.ts` vs `RegisterService`, contrato puro `UsersRepository`, `DrizzleUsersRepository` e erro de domínio `UserAlreadyExistisError`.
 - [x] **Handler de Erros Global:** `app.setErrorHandler` no Fastify com `z.treeifyError` (Zod v4), `throw err` nos controllers e observabilidade condicional por `NODE_ENV`.
+- [x] **Testes Unitários & In-Memory Repository:** Suíte `RegisterService` no Vitest (`3/3`), `MemoryUsersRepository`, `@vitest/ui` e `@vitest/coverage-v8`.
 
 ---
 
@@ -80,3 +81,4 @@
 | **2026-11-27** | **Modelagem de Water 7: Schemas Modulares, FKs e `relations()`**         | **+ ฿ 5.000.000 Berries** | **Water 7**  |
 | **2026-11-28** | **Implementando SOLID: Caso de Uso, Repository Pattern e DIP**           | **+ ฿ 10.000.000 Berries**| **Water 7**  |
 | **2026-11-28** | **Handler de Erros Global: `setErrorHandler` Fastify & `z.treeifyError`** | **+ ฿ 5.000.000 Berries** | **Water 7**  |
+| **2026-12-05** | **Testes Unitários de Caso de Uso: Vitest & `MemoryUsersRepository`**     | **+ ฿ 5.000.000 Berries** | **Water 7**  |
