@@ -15,6 +15,7 @@ export interface CreateUserInput {
 // export type User = typeof userTable.$inferSelect // se sempre mantiver o drizzle orm podemos usar ao inves de tipar na mao
 
 export interface UsersRepository {
+  findById(id: string): Promise<User | null>
   findByEmail(email: string): Promise<User | null>
   create(data: CreateUserInput): Promise<User>
 }

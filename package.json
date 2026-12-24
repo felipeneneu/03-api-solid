@@ -10,7 +10,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:ui": "vitest --ui",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "map": "node ../mapa/bin/launch-mapa.mjs"
   },
   "keywords": [],
   "author": "",
@@ -31,6 +32,7 @@
   "dependencies": {
     "@libsql/client": "0.18.0",
     "bcryptjs": "3.0.3",
+    "dayjs": "1.11.23",
     "dotenv": "18.0.10",
     "drizzle-orm": "0.45.4",
     "fastify": "5.12.8",

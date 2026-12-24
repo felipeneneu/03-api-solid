@@ -1,8 +1,7 @@
 import type { FastifyReply, FastifyRequest } from 'fastify'
 import { z } from 'zod'
-import { DrizzleUsersRepository } from '@/repositories/drizzle/drizzle-users-repository'
 import { UserAlreadyExistisError } from '@/services/errors/user-already-existis-error'
-import { RegisterService } from '@/services/register-service'
+import { makeRegisterService } from '@/services/factories/make-register-service'
 
 export async function registerController(
   request: FastifyRequest,
@@ -17,8 +16,7 @@ export async function registerController(
   const { name, email, password } = registerBodySchema.parse(request.body)
 
   try {
-    const usersRepository = new DrizzleUsersRepository()
-    const registerService = new RegisterService(usersRepository)
+    const registerService = makeRegisterService()
 
     await registerService.execute({
       name,

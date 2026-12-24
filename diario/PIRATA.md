@@ -4,7 +4,7 @@
 **Mentor:** Silvers Rayleigh  
 **Mar Atual:** Grand Line — Em **Water 7** (Estaleiro da Galley-La)  
 **Navio Atual:** Going Merry com Casco Reforçado, Canhões E2E e Cozinha do Baratie  
-**Recompensa Atual (Bounty):** ฿ 185.000.000 Berries _(O Libertador de Alabasta)_
+**Recompensa Atual (Bounty):** ฿ 225.000.000 Berries _(O Libertador de Alabasta)_
 
 ---
 
@@ -58,6 +58,9 @@
 - [x] **Caso de Uso & SOLID (DIP):** Separação `register-controller.ts` vs `RegisterService`, contrato puro `UsersRepository`, `DrizzleUsersRepository` e erro de domínio `UserAlreadyExistisError`.
 - [x] **Handler de Erros Global:** `app.setErrorHandler` no Fastify com `z.treeifyError` (Zod v4), `throw err` nos controllers e observabilidade condicional por `NODE_ENV`.
 - [x] **Testes Unitários & In-Memory Repository:** Suíte `RegisterService` no Vitest (`3/3`), `MemoryUsersRepository`, `@vitest/ui` e `@vitest/coverage-v8`.
+- [x] **Autenticação, Factories & Perfil:** `AuthenticateService` (prevenção de User Enumeration), `make-*` Factories, `GetUserProfileService` (`ResourceNotFoundError`) e `8/8` testes unitários passando.
+- [x] **Caso de Uso de Check-In & Diagnóstico de Runtime:** `CheckInService`, `CheckInsRepository` (`validated_at?` opcional), `MemoryCheckInsRepository`, resolução de `ReferenceError` por `import type` e `9/9` testes passando.
+- [x] **Regras de Check-In, TDD & Fake Timers:** `GymsRepository`, cálculo de distância máxima (`0.1 km`), trava de 1 check-in por dia com `dayjs`, `vi.useFakeTimers()`/`vi.setSystemTime()` e `12/12` testes unitários passando.
 
 ---
 
@@ -82,3 +85,6 @@
 | **2026-11-28** | **Implementando SOLID: Caso de Uso, Repository Pattern e DIP**           | **+ ฿ 10.000.000 Berries**| **Water 7**  |
 | **2026-11-28** | **Handler de Erros Global: `setErrorHandler` Fastify & `z.treeifyError`** | **+ ฿ 5.000.000 Berries** | **Water 7**  |
 | **2026-12-05** | **Testes Unitários de Caso de Uso: Vitest & `MemoryUsersRepository`**     | **+ ฿ 5.000.000 Berries** | **Water 7**  |
+| **2026-12-06** | **Autenticação, Factories (`make-*`) & `GetUserProfileService` (8/8)**    | **+ ฿ 25.000.000 Berries**| **Water 7**  |
+| **2026-12-13** | **Check-In Service, Contratos Opcionais & `import type` em Runtime (9/9)** | **+ ฿ 5.000.000 Berries** | **Water 7**  |
+| **2026-12-24** | **Regras de Check-In (100m & 1/dia), `GymsRepository` & Fake Timers (12/12)** | **+ ฿ 10.000.000 Berries** | **Water 7**  |

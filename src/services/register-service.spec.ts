@@ -1,15 +1,19 @@
 import { compare } from 'bcryptjs'
-import { describe, expect, it } from 'vitest'
+import { beforeEach, describe, expect, it } from 'vitest'
 import { MemoryUsersRepository } from '@/repositories/in-memory-repository/memory-users-repository'
 import { UserAlreadyExistisError } from './errors/user-already-existis-error'
 import { RegisterService } from './register-service'
 
-describe('Register Service', () => {
-  it('should be able to register a new user', async () => {
-    const usersRepository = new MemoryUsersRepository()
-    const registerService = new RegisterService(usersRepository)
+let usersRepository: MemoryUsersRepository
+let sut: RegisterService
 
-    const { user } = await registerService.execute({
+describe('Register Service', () => {
+  beforeEach(() => {
+    usersRepository = new MemoryUsersRepository()
+    sut = new RegisterService(usersRepository)
+  })
+  it('should be able to register a new user', async () => {
+    const { user } = await sut.execute({
       name: 'Sanji',
       email: 'sanji@email.com',
       password: '123456',
@@ -19,10 +23,7 @@ describe('Register Service', () => {
   })
 
   it('should hash user password upon registration', async () => {
-    const usersRepository = new MemoryUsersRepository()
-    const registerService = new RegisterService(usersRepository)
-
-    const { user } = await registerService.execute({
+    const { user } = await sut.execute({
       name: 'Sanji',
       email: 'sanji@email.com',
       password: '123456',
@@ -37,19 +38,16 @@ describe('Register Service', () => {
   })
 
   it('should not be able to register with same email twice', async () => {
-    const usersRepository = new MemoryUsersRepository()
-    const registerService = new RegisterService(usersRepository)
-
     const email = 'sanji@email.com'
 
-    await registerService.execute({
+    await sut.execute({
       name: 'Sanji',
       email,
       password: '123456',
     })
 
     await expect(() =>
-      registerService.execute({
+      sut.execute({
         name: 'Sanji',
         email,
         password: '123456',
