@@ -4,7 +4,7 @@
 **Mentor:** Silvers Rayleigh  
 **Mar Atual:** Grand Line — Em **Water 7** (Estaleiro da Galley-La)  
 **Navio Atual:** Going Merry com Casco Reforçado, Canhões E2E e Cozinha do Baratie  
-**Recompensa Atual (Bounty):** ฿ 225.000.000 Berries _(O Libertador de Alabasta)_
+**Recompensa Atual (Bounty):** ฿ 240.000.000 Berries _(O Libertador de Alabasta)_
 
 ---
 
@@ -61,6 +61,7 @@
 - [x] **Autenticação, Factories & Perfil:** `AuthenticateService` (prevenção de User Enumeration), `make-*` Factories, `GetUserProfileService` (`ResourceNotFoundError`) e `8/8` testes unitários passando.
 - [x] **Caso de Uso de Check-In & Diagnóstico de Runtime:** `CheckInService`, `CheckInsRepository` (`validated_at?` opcional), `MemoryCheckInsRepository`, resolução de `ReferenceError` por `import type` e `9/9` testes passando.
 - [x] **Regras de Check-In, TDD & Fake Timers:** `GymsRepository`, cálculo de distância máxima (`0.1 km`), trava de 1 check-in por dia com `dayjs`, `vi.useFakeTimers()`/`vi.setSystemTime()` e `12/12` testes unitários passando.
+- [x] **Casos de Uso Completos & `DrizzleCheckInsRepository`:** Services de academias, métricas, histórico e validação (`22/22` testes), tradução Prisma → Drizzle (`update` + `.returning()`, `$count`, `limit`/`offset`, `and`/`gte`/`lte`) e Sabatina de Paginação aprovada.
 
 ---
 
@@ -88,3 +89,4 @@
 | **2026-12-06** | **Autenticação, Factories (`make-*`) & `GetUserProfileService` (8/8)**    | **+ ฿ 25.000.000 Berries**| **Water 7**  |
 | **2026-12-13** | **Check-In Service, Contratos Opcionais & `import type` em Runtime (9/9)** | **+ ฿ 5.000.000 Berries** | **Water 7**  |
 | **2026-12-24** | **Regras de Check-In (100m & 1/dia), `GymsRepository` & Fake Timers (12/12)** | **+ ฿ 10.000.000 Berries** | **Water 7**  |
+| **2026-12-26** | **Services de Academias/Métricas/Validação (22/22) & `DrizzleCheckInsRepository`** | **+ ฿ 15.000.000 Berries** | **Water 7**  |
