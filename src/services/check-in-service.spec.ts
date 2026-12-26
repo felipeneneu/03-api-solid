@@ -1,25 +1,27 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { MemoryCheckInsRepository } from '@/repositories/in-memory-repository/memory-check-in-repository'
+import { MemoryCheckInsRepository } from '@/repositories/in-memory-repository/memory-check-ins-repository'
 import { MemoryGymsRepository } from '@/repositories/in-memory-repository/memory-gyms-repository'
 import { CheckInService } from './check-in-service'
+import { MaxDistanceError } from './errors/max-distance-error'
+import { MaxNumberOfCheckInsError } from './errors/max-number-of-check-ins-error'
 
 let checkInsRepository: MemoryCheckInsRepository
 let gymsRepository: MemoryGymsRepository
 let sut: CheckInService
 
 describe('CheckIn Service', () => {
-  beforeEach(() => {
+  beforeEach(async () => {
     checkInsRepository = new MemoryCheckInsRepository()
     gymsRepository = new MemoryGymsRepository()
     sut = new CheckInService(checkInsRepository, gymsRepository)
 
-    gymsRepository.items.push({
+    gymsRepository.create({
       id: 'gym-01',
-      title: 'JavaScript Gym',
-      description: '',
+      title: 'Academia do Zoro',
+      description: 'Academia do Zoro',
+      phone: '123456789',
       latitude: -22.278682,
       longitude: -48.5487495,
-      phone: '',
     })
 
     vi.useFakeTimers()
@@ -61,7 +63,7 @@ describe('CheckIn Service', () => {
         userLatitude: -22.278682,
         userLongitude: -48.5487495,
       }),
-    ).rejects.toBeInstanceOf(Error)
+    ).rejects.toBeInstanceOf(MaxNumberOfCheckInsError)
   })
 
   it('should be able to check in twice but in different days', async () => {
@@ -105,6 +107,6 @@ describe('CheckIn Service', () => {
         userLatitude: -22.278682,
         userLongitude: -48.5487495,
       }),
-    ).rejects.toBeInstanceOf(Error)
+    ).rejects.toBeInstanceOf(MaxDistanceError)
   })
 })

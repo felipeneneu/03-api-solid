@@ -1,11 +1,15 @@
 import { userTable } from '@/db'
 import { db } from '@/lib/drizzle'
-import type { User, UsersRepository } from '../users-repository'
+import type { UsersRepository } from '../users-repository'
 
 export class DrizzleUsersRepository implements UsersRepository {
-  findById(id: string): Promise<User | null> {
-    throw new Error('Method not implemented.')
+  async findById(id: string) {
+    const user = await db.query.userTable.findFirst({
+      where: (users, { eq }) => eq(users.id, id),
+    })
+    return user ?? null
   }
+
   async findByEmail(email: string) {
     const user = await db.query.userTable.findFirst({
       where: (users, { eq }) => eq(users.email, email),
@@ -13,6 +17,7 @@ export class DrizzleUsersRepository implements UsersRepository {
 
     return user ?? null
   }
+
   async create(data: typeof userTable.$inferInsert) {
     const [user] = await db.insert(userTable).values(data).returning()
 

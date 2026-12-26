@@ -1,6 +1,6 @@
 import { hash } from 'bcryptjs'
 import type { User, UsersRepository } from '@/repositories/users-repository'
-import { UserAlreadyExistisError } from './errors/user-already-existis-error'
+import { UserAlreadyExistsError } from './errors/user-already-exists-error'
 
 interface RegisterServiceRequest {
   name: string
@@ -24,7 +24,7 @@ export class RegisterService {
 
     const userWithSameEmail = await this.usersRepository.findByEmail(email)
     if (userWithSameEmail) {
-      throw new UserAlreadyExistisError()
+      throw new UserAlreadyExistsError()
     }
 
     const user = await this.usersRepository.create({

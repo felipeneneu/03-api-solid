@@ -1,7 +1,7 @@
 import { compare } from 'bcryptjs'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { MemoryUsersRepository } from '@/repositories/in-memory-repository/memory-users-repository'
-import { UserAlreadyExistisError } from './errors/user-already-existis-error'
+import { UserAlreadyExistsError } from './errors/user-already-exists-error'
 import { RegisterService } from './register-service'
 
 let usersRepository: MemoryUsersRepository
@@ -52,6 +52,6 @@ describe('Register Service', () => {
         email,
         password: '123456',
       }),
-    ).rejects.toBeInstanceOf(UserAlreadyExistisError)
+    ).rejects.toBeInstanceOf(UserAlreadyExistsError)
   })
 })

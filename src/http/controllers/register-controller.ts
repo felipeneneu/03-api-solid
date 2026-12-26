@@ -1,6 +1,6 @@
 import type { FastifyReply, FastifyRequest } from 'fastify'
 import { z } from 'zod'
-import { UserAlreadyExistisError } from '@/services/errors/user-already-existis-error'
+import { UserAlreadyExistsError } from '@/services/errors/user-already-exists-error'
 import { makeRegisterService } from '@/services/factories/make-register-service'
 
 export async function registerController(
@@ -24,7 +24,7 @@ export async function registerController(
       password,
     })
   } catch (err) {
-    if (err instanceof UserAlreadyExistisError) {
+    if (err instanceof UserAlreadyExistsError) {
       return reply.status(409).send({
         message: err.message,
       })

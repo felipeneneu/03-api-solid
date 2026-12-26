@@ -2,7 +2,7 @@ import { hash } from 'bcryptjs'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { MemoryUsersRepository } from '@/repositories/in-memory-repository/memory-users-repository'
 import { InvalidCredentialsError } from './errors/invalid-credentials-error'
-import { ResourceNotFoundError } from './errors/resource-not-found'
+import { ResourceNotFoundError } from './errors/resource-not-found-error'
 import { GetUserProfileService } from './get-user-profile-service'
 
 let usersRepository: MemoryUsersRepository
