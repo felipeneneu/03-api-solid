@@ -14,3 +14,12 @@ coverage
 *.db-shm
 *.sqlite
 *.sqlite3
+
+# Livros de Ensino
+/code
+.bookforge/
+/docs
+/chapters
+.agents/agents
+AGENTSLIVRO.md
+book.config.yaml
