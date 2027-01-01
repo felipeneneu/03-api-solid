@@ -4,7 +4,7 @@
 **Mentor:** Silvers Rayleigh  
 **Mar Atual:** Grand Line — Em **Water 7** (Estaleiro da Galley-La)  
 **Navio Atual:** Going Merry com Casco Reforçado, Canhões E2E e Cozinha do Baratie  
-**Recompensa Atual (Bounty):** ฿ 260.000.000 Berries _(O Arquiteto da Galley-La)_
+**Recompensa Atual (Bounty):** ฿ 275.000.000 Berries _(O Mestre Construtor de Water 7)_
 
 ---
 
@@ -63,6 +63,8 @@
 - [x] **Regras de Check-In, TDD & Fake Timers:** `GymsRepository`, cálculo de distância máxima (`0.1 km`), trava de 1 check-in por dia com `dayjs`, `vi.useFakeTimers()`/`vi.setSystemTime()` e `12/12` testes unitários passando.
 - [x] **Casos de Uso Completos & `DrizzleCheckInsRepository`:** Services de academias, métricas, histórico e validação (`22/22` testes), tradução Prisma → Drizzle (`update` + `.returning()`, `$count`, `limit`/`offset`, `and`/`gte`/`lte`) e Sabatina de Paginação aprovada.
 - [x] **JWT, Refresh Token, RBAC & Suíte E2E Completa:** Enum `role` (`'ADMIN' | 'MEMBER'`) no Drizzle SQLite, `FastifyJWT` augmentation, cookie `httpOnly` de `refreshToken`, `verifyUserRole` e `11/11` testes E2E passando com `vitest-environment-drizzle`.
+- [x] **CI/CD com GitHub Actions:** Workflow `run-unit-tests.yml` com `npm ci` e alinhamento de paridade para Node 24 (`10/10` unit + `11/11` e2e verdes).
+- [ ] **Boss Fight de Water 7:** ⚔️ *Desbloqueada — aguardando Sabatina Final!*
 
 ---
 
@@ -92,3 +94,4 @@
 | **2026-12-24** | **Regras de Check-In (100m & 1/dia), `GymsRepository` & Fake Timers (12/12)** | **+ ฿ 10.000.000 Berries** | **Water 7**  |
 | **2026-12-26** | **Services de Academias/Métricas/Validação (22/22) & `DrizzleCheckInsRepository`** | **+ ฿ 15.000.000 Berries** | **Water 7**  |
 | **2027-01-01** | **RBAC, JWT + Refresh Token (`httpOnly`), Enum SQLite & Suíte E2E (`11/11`)** | **+ ฿ 20.000.000 Berries** | **Water 7**  |
+| **2027-01-01** | **CI/CD com GitHub Actions (`run-unit-tests.yml`) & Conclusão das Aulas de Water 7** | **+ ฿ 15.000.000 Berries** | **Water 7**  |
