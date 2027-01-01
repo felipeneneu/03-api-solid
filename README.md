@@ -21,12 +21,12 @@ GymPass style app.
 - [x] O usuario nao pode fazer 2 check-ins no mesmo dia;
 - [x] O usuario nao pode fazer check-in se nao estiver perto de (100m) da academia;
 - [x] O check-in so pode ser validado ate 20 min apos criado;
-- [ ] O check-in so pode ser validado por administradores;
-- [ ] A academia so pode ser cadastrada por administradores;
+- [x] O check-in so pode ser validado por administradores;
+- [x] A academia so pode ser cadastrada por administradores;
 
 ## RNFs (Requisitos nao-funcionais)
 
 - [x] A senha do usuario precisa estar criptografada;
 - [x] Os dados da aplicacao precisa estar persistindo em um banco (PostgreSql ou Sqlite);
 - [x] Todas listas de dados precisam estar paginada em 20 itens por pagina;
-- [ ] O usuario deve ser identificado por um JWT (JSON web token)
+- [x] O usuario deve ser identificado por um JWT (JSON web token)

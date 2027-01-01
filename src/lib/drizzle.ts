@@ -14,3 +14,8 @@ export const db = drizzle(env.DATABASE_URL, {
   schema,
   logger: env.NODE_ENV === 'dev',
 })
+
+if (env.NODE_ENV === 'test') {
+  ;(globalThis as { __drizzleClient?: typeof db.$client }).__drizzleClient =
+    db.$client
+}

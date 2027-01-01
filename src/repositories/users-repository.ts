@@ -4,12 +4,14 @@ export interface User {
   email: string
   password_hash: string
   created_at: Date
+  role: 'ADMIN' | 'MEMBER'
 }
 
 export interface CreateUserInput {
   name: string
   email: string
   password_hash: string
+  role?: 'ADMIN' | 'MEMBER'
 }
 
 // export type User = typeof userTable.$inferSelect // se sempre mantiver o drizzle orm podemos usar ao inves de tipar na mao

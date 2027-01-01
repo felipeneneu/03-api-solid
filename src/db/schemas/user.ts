@@ -8,6 +8,9 @@ export const userTable = sqliteTable('users', {
     .primaryKey()
     .$defaultFn(() => randomUUID()),
   name: text().notNull(),
+  role: text({ enum: ['ADMIN', 'MEMBER'] })
+    .notNull()
+    .default('MEMBER'),
   email: text().notNull().unique(),
   password_hash: text().notNull(),
   created_at: int({
